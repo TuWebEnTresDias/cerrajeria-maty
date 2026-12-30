@@ -5,3 +5,8 @@
 ## Página
 
 - [Inicio](https://cerrajeriamaty.com/): Servicios, área de atención, trabajo compartido, preguntas frecuentes y contacto.
+
+## Blog
+
+- [Consejos de cerrajería](https://cerrajeriamaty.com/blogs/): Orientación general para cuidar llaves y cerraduras.
+- [Llave dura al girar](https://cerrajeriamaty.com/blogs/llave-dura-cuando-dejar-de-insistir/): Qué observar y cuándo dejar de insistir y consultar.
